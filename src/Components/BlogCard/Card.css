@@ -1,0 +1,79 @@
+.container .row .card{
+    height: 600px;
+    border: 0;
+    /* width: 400px; */
+    background-color: #161616;
+    cursor: pointer;
+    transition: all 0.4s;
+}
+.container .row .card .card-content .span-badge{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 0;
+}
+.container .row .card .card-content .meta-span{
+    font-size: 14px;
+    font-weight: 400;
+    color: #737373;
+    /* display: inline-block; */
+    margin-top: -10px;
+    margin-left: 120px;
+}
+.container .row .card .card-content h4{
+    font-size: 20px;
+    color: white;
+    font-weight: 700;
+    /* margin-top: 0; */
+}
+.container .row .card .card-content p{
+    font-size: 14px;
+    font-weight: 400;
+}
+.container .row .image img{
+    height: 250px;
+}
+.container .row .card .image-avatar img{
+   width: 40px;
+   height: 40px;
+   border-radius: 50%; 
+}
+.container .row .card .footer-end{
+    border-top: 1px solid #73737325;
+   
+}
+.container .row .card .info h6{
+    font-size: 14px;
+    font-weight: 500;
+}
+.container .row .card .info span{
+    font-size: 12px;
+    font-weight: 400;
+    color: #737373;
+    display: block;
+    margin-top: -5px;
+}
+.container .row .card .a-arrow{
+    background-color: rgba(255, 105, 0 , 0.2);
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container .row .card:hover{
+    transform: translateY(-8px);
+}
+.container .row .card:hover h4{
+    color: #FF6900;
+    transition: all 0.4s;
+}
+.container .row .card:hover .a-arrow{
+    background-color: #FF6900;
+    color: white !important;
+    transition: all 0.4s;
+}
+

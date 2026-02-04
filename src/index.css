@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+body{
+     font-family: "Tajawal", sans-serif;
+}
+.active{
+    background-color: #F46A13;
+    color: white !important;
+    padding: 10px 15px;
+    border-radius: 25px;
+}
+.bg-color{
+    background-color: #FF6900;
+}
+.active-btn{
+    background-color: #F46A13 !important;
+    color: white;
+    border-radius: 12px;
+    border: 0;
+    font-size: 14px;
+    font-weight: 500;
+    /* padding: 10px 50px; */
+}
+.filter-btn{
+    background-color: #161616;
+    color: #a1a1a1;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 12px;
+    cursor: pointer;
+    padding: 6px 18px;
+    transition: all 0.4s;
+    border: 0;
+    border: 1px solid transparent;
+}
+.filter-btn:hover{
+    border: 1px solid #F46A13;
+    transition: all 0.4s;
+}

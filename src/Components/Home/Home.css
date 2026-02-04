@@ -1,0 +1,278 @@
+.home{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    min-height: 100vh;
+}
+.badge-color{
+      border: 1px solid #fa9e1e9e;
+    padding: 10px 25px;
+     border-radius: 25px;
+     color: #F36712;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.container .badge{
+    border: 1px solid #fa9e1e9e;
+    padding: 10px 15px;
+     border-radius: 25px;
+     color: #d4d4d4;
+}
+
+
+.container h1 ,
+.container h2{
+    color: white;
+    font-weight: 700;
+    font-size: 72px !important;
+}
+.container h1 span{
+    color: #FA9F1E;
+    font-size: 72px;
+    font-weight: 700;
+}
+.container p{
+    color: #a1a1a1;
+    margin-top: 30px;
+    font-size: 24px;
+    font-weight: 400;
+}
+.container .link-1 ,
+.container .link-2{
+    width: 80px;
+    height: 40px;
+    border-radius: 25px;
+    padding: 15px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    display: inline;
+    margin-top: 50px;
+}
+.container .link-1{
+      background-color: #F36712;
+}
+/* .container .link-1:hover {
+    transform: translateY(-6px) !important;
+} */
+.container .link-2{
+    background-color: #0E0C0A;
+    border: 1px solid #a1a1a1;
+    transition: all 0.4s;
+}
+.container .link-2:hover{
+    border: 1px solid #F36712;
+    color: #F36712 !important;
+}
+
+.container.two{
+    margin-top: 70px;
+}
+.container .sm-card{
+    background-color: #141414;
+    border: 1px solid #a1a1a1;
+    border-radius: 18px;
+    width: 140px;
+    height: 130px;
+    /* padding-bottom: 50px; */
+    transition: all 0.4s;
+}
+.container .sm-card:hover{
+    transform: scale(1.05);
+}
+.container .sm-card .p1  {
+    margin-top: -2px;
+    color: #FA9F1E;
+    font-size: 30px;
+    font-weight: 700;
+}
+.container .sm-card .p2{
+    margin-top: -10px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.sec-two{
+    padding-block: 140px;
+}
+.sec-two span{
+    font-size: 14px;
+    font-weight: 500;
+}
+.sec-two h2{
+    font-size: 60px;
+    font-weight: 700;
+}
+.sec-two p{
+    font-weight: 400;
+    font-size: 18px;
+}
+.sec-two .all{
+    background-color: #FA5500;
+    border-radius: 12px;
+    width: 120px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+}
+.sec-two .all:hover span{
+    transform: translateX(-5px);
+    transition: 0.4s all;
+}
+
+.sec-three{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.sec-three .container h1{
+    font-size: 60px;
+    font-weight: 700;
+}
+.sec-three .container .para{
+    font-size: 18px;
+    font-weight: 400;
+    color: #a1a1a1;
+}
+.sec-three .container .row .card{
+    background-color: #161616;
+    border-radius: 12px;
+    display: flex;
+    align-items: flex-start;
+   padding-right: 25px;
+   width: 250px;
+   height: 150px;
+   padding-top: 20px;
+     transition: 0.4s all;
+}
+.sec-three .container .row .card .icon{
+    background-color: rgba(244, 106, 19 , 0.1);
+    padding: 25px 20px;
+    width: 50px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+}
+.sec-three .container .row .card h6{
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+.sec-three .container .row .card p{
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: -0px;
+}
+.sec-three .container .row .card:hover{
+    background: #F5A500;
+background: linear-gradient(309deg, rgba(245, 165, 0, 1) 49%, rgba(255, 112, 0, 1) 100%);
+  transition: 0.4s all;
+  transform: translateY(-6px);
+}
+.sec-three .container .row .card:hover .icon .icon-gear{
+    color: white !important;
+}
+
+.sec-four{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.sec-four .container h2{
+    font-size: 60px;
+    font-weight: 700;
+}
+.sec-four .container div p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #a1a1a1;
+}
+.sec-four .container div a{
+    color: #FF6900;
+    font-size: 16px;
+    font-weight: 600;
+}
+.sec-four .container div a:hover{
+    color: #F5A500;
+}
+.sec-four .container div a:hover .arr{
+    color: #F5A500;
+    transform: translateX(-10px);
+    transition: 0.4s all;
+}
+
+.sec-five{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    border-top: 1px solid #73737330
+}
+.sec-five .container .card-email{
+    background-color: #161616;
+    border-radius: 25px;
+    width: 850px;
+    height: 450px;
+    margin: auto;
+}
+.sec-five .container .card-email .icon-email{
+    width: 70px;
+    height: 60px;
+    border-radius: 18px;
+    background-color: #FE5D00;
+    color: white;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sec-five .container .card-email h2{
+    font-size: 36px !important;
+    font-weight: 700;
+    color: white;
+}
+.sec-five .container .card-email h2 span{
+    color: #FA921C;
+}
+.sec-five .container .card-email p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #a1a1a1;
+}
+.sec-five .container .card-email input{
+    background-color: #0A0A0A;
+    border: 1px solid #77777722;
+    border-radius: 12px;
+}
+.sec-five .container .card-email input::placeholder{
+    color: #777;
+    font-size: 16px;
+    font-weight: 400;
+}
+.sec-five .container .card-email input:focus{
+       border-color: #FD5B00;
+    box-shadow: 0 0 0 2px rgba(253, 91, 0, 0.25);
+}
+.sec-five .container .card-email .btn-sub{
+    border-radius: 12px;
+    background-color: #FF6600;
+    border: 0;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.4s;
+}
+.sec-five .container .card-email .btn-sub:hover{
+    background-color: #E14000;
+}
+.sec-five .container .card-email ul li{
+    color: #737373;
+    font-size: 14px;
+    font-weight: 400;
+}
+.sec-five .container .card-email ul li span{
+    font-size: 14px;
+    font-weight: 500;
+}

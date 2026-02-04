@@ -1,0 +1,61 @@
+.not-found{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #0C0C0A;
+}
+h1{
+    font-size: 180px;
+    font-weight: 900;
+    color: #F3A600;
+}
+h4{
+    font-weight: 700;
+    font-size: 30px;
+    margin-top: 50px;
+}
+p{
+    color: #a1a1a1;
+    font-size: 18px;
+    font-weight: 400;
+}
+.link-home ,
+.link-search{
+    font-size: 16px;
+    font-weight: 600;
+    padding: 20px 10px;
+    border-radius: 25px;
+}
+.link-home{
+    background-color: #F56C14;
+    display: inline-block;
+    transition: 0.4s all;
+}
+.link-home:hover{
+    transform:  translateY(-6px);
+}
+.link-search{
+    background-color: #120D0A;
+    border: 1px solid #a1a1a1;
+}
+.link-search:hover{
+    border: 1px solid #F56C14;
+    color: #F56C14;
+}
+.link-search:hover span{
+    color: #F56C14;
+}
+ul{
+    margin-left: 50px;
+}
+ul li a{
+    color: #F56C14;
+}
+ul li:hover a{
+    text-decoration: underline;
+}
+
+.end span{
+    font-size: 14px;
+    font-weight: 400;
+    color: #737373;
+}

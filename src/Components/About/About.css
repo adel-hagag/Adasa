@@ -1,0 +1,89 @@
+.about{
+    padding-top: 150px;
+    padding-bottom: 100px;
+}
+.about .container .span-about{
+    background-color: rgba(255, 105, 0 , 0.2);
+}
+.about .container h1{
+    font-size: 60px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+.about .container p{
+    font-size: 20px;
+    font-weight: 400;
+    color: #a1a1a1;
+}
+.about .container .card-about{
+    background-color: #141414;
+    border-radius: 12px;
+   width: 220px;
+   /* max-width: 220px; */
+   height: 150px;
+    text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  border: 1px solid #77777736;
+}
+.about .container .card-about .icon-users{
+    color: #FF6900;
+}
+.about .container .card-about h6{
+    font-size: 30px;
+    font-weight: 700;
+    color: #FA9E1E;
+    margin-top: 5px;
+}
+.about .container .card-about span{
+    font-size: 14px;
+    font-weight: 400;
+    color: #737373;
+    margin-top: 4px;
+}
+
+.question{
+    background: #FC5800;
+background: linear-gradient(136deg, rgba(252, 88, 0, 1) 39%, rgba(247, 159, 2, 1) 100%);
+padding: 100px;
+}
+.question h2{
+    font-size: 36px;
+    font-weight: 700;
+    color: white;
+}
+.question p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #fffc;
+    margin-top: 30px;
+}
+.question .link-mail{
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 15px 25px;
+    border-radius: 12px;
+    transition: all 0.4s;
+}
+.question .link-mail:hover{
+    transform: translateY(-6px);
+}
+.question .link-blog{
+    background-color: transparent;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 15px 25px;
+    border-radius: 12px;
+    border: 1px solid #fffc;
+    transition: 0.4s all;
+}
+.question .link-blog:hover{
+    background-color: white;
+    color: black;
+}
